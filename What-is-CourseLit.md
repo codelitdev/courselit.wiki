@@ -7,3 +7,5 @@ Using Courselit, you can start your own online teaching business in minutes. The
 - Media Management
 - Students Management
 - Publishing Blogs
+
+For more information, you can checkout our [website](https://codelit.github.io/courselit/).
