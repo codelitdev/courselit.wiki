@@ -13,4 +13,4 @@ This user can browse the website, take courses, track his progress and leave com
 Login with an `admin` account at `/create` path of your website and go to the `Users` section. From there you can manage your users.
 
 #### Demonstration
-![](https://imgur.com/a/vq5a6Lk)
+![](https://i.imgur.com/kPs4gBY.gif)
